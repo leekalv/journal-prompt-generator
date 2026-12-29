@@ -1,4 +1,4 @@
-Need a json file that contains your prompts like this:
+provide json file that contains prompts like this:
 
 {
   "prompts": [
